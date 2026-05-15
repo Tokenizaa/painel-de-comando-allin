@@ -1,0 +1,8 @@
+{
+  "name": "Dialog Orchestra 2.0",
+  "description": "Plataforma Operacional Comercial moderna para gestão de leads, importação massiva, Customer 360 e automação de vendas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
